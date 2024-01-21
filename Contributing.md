@@ -2,7 +2,7 @@
 
 We welcome contributions! To contribute to Laser Slides, follow these steps:
 
-1. [Fork the repository](#link-to-repository).
+1. [Fork the repository](#https://github.com/oiiakm/Laser-Slides.git).
 2. Create a new branch: `git checkout -b feature-name`.
 3. Make your changes and commit: `git commit -m 'Description of changes'`.
 4. Push to the branch: `git push origin feature-name`.
