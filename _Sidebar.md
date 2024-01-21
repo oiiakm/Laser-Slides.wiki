@@ -12,7 +12,7 @@
      - [Setting up BEYOND](Getting-Started#setting-up-beyond)
 
 ## [Usage](usage)
-  - [Home Screen](home-screen)
+  - [Home Screen](Usage#home-screen)
   - [Network Screen](Usage#network-screen)
   - [Settings Screen](Usage#settings-screen)
   - [Help Screen](Usage#help-screen)
