@@ -6,7 +6,7 @@ Welcome to Laser Slides, a user-friendly OSC (Open Sound Control) app designed t
 
 OSC is a powerful protocol that facilitates communication among computers, sound synthesizers, and multimedia devices. In the context of laser presentations, OSC allows precise and dynamic control, enabling you to modify parameters, trigger cues, and create stunning visual displays.
 
-For detailed information on OSC communication in BEYOND, refer to the [BEYOND OSC Documentation](https://wiki.pangolin.com/doku.php?id=beyond:osc_in_beyond#:~:text=OSC%20communication%20has%20two%20parts,server%20will%20ignore%20that%20command). This documentation will guide you through the OSC commands supported by BEYOND, allowing you to tailor Laser Slides commands to your specific needs.
+For detailed information on OSC communication in BEYOND, refer to the [BEYOND OSC Documentation](https://wiki.pangolin.com/beyond:osc_commands). This documentation will guide you through the OSC commands supported by BEYOND, allowing you to tailor Laser Slides commands to your specific needs.
 
 ---
 
