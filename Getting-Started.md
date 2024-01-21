@@ -75,8 +75,6 @@ To install Laser Slides on your Android device:
 7. **Save and Apply Changes:**
    - Save your configurations in BEYOND and apply any changes made.
 
-8. **Test the Connection:**
-   - Ensure successful communication between Laser Slides and BEYOND.
 
 Refer to the official Pangolin documentation for more specific details regarding BEYOND configuration.
 
